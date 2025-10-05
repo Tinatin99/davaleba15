@@ -1,20 +1,23 @@
-// <!-- მთავარ კონტენტზე გადასვლა
-// Google Classroom
-// Classroom
-// BTU- Mentorship program
-// Front-End Development
-// 15 ლექცია
-// Nino Sopoian
-// •
-// 20:13
+მთავარ კონტენტზე გადასვლა
+Google Classroom
+Classroom
+BTU- Mentorship program
+Front-End Development
+15 ლექცია
+Nino Sopoian
+•
+29 სექ (რედაქტირების დრო: Გუშინ)
 
-// js.js
-// JavaScript
-// კლასის კომენტარები
+js.js
+JavaScript
 
-// კლასზე კომენტარის დამატება…
+script.js
+JavaScript
+კლასის კომენტარები
 
-// 15 ლექცია
+კლასზე კომენტარის დამატება…
+
+15 ლექცია
 // რა არის გარემო (Environment)
 // https://javascript.info/browser-environment
 
@@ -135,5 +138,5 @@
 // // 9. წვდომა ატრიბუტით კონკრეტული მნიშვნელობით
 // const elemsNine = document.querySelectorAll('[data-item="85"]');
 // console.log(elemsNine);
-// js.js
-// ნაჩვენებია js.js -->
+js.js
+ნაჩვენებია js.js
